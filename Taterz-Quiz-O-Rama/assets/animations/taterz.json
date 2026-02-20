@@ -1,0 +1,3445 @@
+{
+	"textures": [
+		{
+			"image": "taterz-0.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2039,
+				"h": 1880
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "taterz0124.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 17,
+						"y": 99,
+						"w": 777,
+						"h": 384
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 777,
+						"h": 384
+					}
+				},
+				{
+					"filename": "taterz0123.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 117,
+						"w": 743,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 387,
+						"w": 743,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0122.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 135,
+						"w": 695,
+						"h": 348
+					},
+					"frame": {
+						"x": 780,
+						"y": 1,
+						"w": 695,
+						"h": 348
+					}
+				},
+				{
+					"filename": "taterz0121.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 120,
+						"w": 669,
+						"h": 360
+					},
+					"frame": {
+						"x": 1,
+						"y": 755,
+						"w": 669,
+						"h": 360
+					}
+				},
+				{
+					"filename": "taterz0120.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 3,
+						"y": 105,
+						"w": 648,
+						"h": 372
+					},
+					"frame": {
+						"x": 1,
+						"y": 1117,
+						"w": 648,
+						"h": 372
+					}
+				},
+				{
+					"filename": "taterz0119.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 89,
+						"w": 619,
+						"h": 388
+					},
+					"frame": {
+						"x": 1,
+						"y": 1491,
+						"w": 619,
+						"h": 388
+					}
+				},
+				{
+					"filename": "taterz0117.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 14,
+						"y": 56,
+						"w": 544,
+						"h": 421
+					},
+					"frame": {
+						"x": 1477,
+						"y": 1,
+						"w": 544,
+						"h": 421
+					}
+				},
+				{
+					"filename": "taterz0118.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 72,
+						"w": 579,
+						"h": 405
+					},
+					"frame": {
+						"x": 780,
+						"y": 351,
+						"w": 579,
+						"h": 405
+					}
+				},
+				{
+					"filename": "taterz0116.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 14,
+						"y": 44,
+						"w": 518,
+						"h": 433
+					},
+					"frame": {
+						"x": 672,
+						"y": 758,
+						"w": 518,
+						"h": 433
+					}
+				},
+				{
+					"filename": "taterz0115.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 13,
+						"y": 33,
+						"w": 461,
+						"h": 444
+					},
+					"frame": {
+						"x": 651,
+						"y": 1193,
+						"w": 461,
+						"h": 444
+					}
+				},
+				{
+					"filename": "taterz0110.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 10,
+						"y": 19,
+						"w": 427,
+						"h": 458
+					},
+					"frame": {
+						"x": 1361,
+						"y": 424,
+						"w": 427,
+						"h": 458
+					}
+				},
+				{
+					"filename": "taterz0111.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 9,
+						"w": 424,
+						"h": 468
+					},
+					"frame": {
+						"x": 1192,
+						"y": 884,
+						"w": 424,
+						"h": 468
+					}
+				},
+				{
+					"filename": "taterz0112.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 13,
+						"y": 0,
+						"w": 420,
+						"h": 477
+					},
+					"frame": {
+						"x": 1618,
+						"y": 884,
+						"w": 420,
+						"h": 477
+					}
+				},
+				{
+					"filename": "taterz0113.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 13,
+						"y": 10,
+						"w": 423,
+						"h": 467
+					},
+					"frame": {
+						"x": 1114,
+						"y": 1354,
+						"w": 423,
+						"h": 467
+					}
+				},
+				{
+					"filename": "taterz0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 135,
+						"w": 420,
+						"h": 348
+					},
+					"frame": {
+						"x": 1539,
+						"y": 1363,
+						"w": 420,
+						"h": 348
+					}
+				}
+			]
+		},
+		{
+			"image": "taterz-1.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1822,
+				"h": 1959
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "taterz0114.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 13,
+						"y": 21,
+						"w": 427,
+						"h": 456
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 427,
+						"h": 456
+					}
+				},
+				{
+					"filename": "taterz0109.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 8,
+						"y": 29,
+						"w": 431,
+						"h": 448
+					},
+					"frame": {
+						"x": 430,
+						"y": 1,
+						"w": 431,
+						"h": 448
+					}
+				},
+				{
+					"filename": "taterz0108.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 39,
+						"w": 433,
+						"h": 438
+					},
+					"frame": {
+						"x": 863,
+						"y": 1,
+						"w": 433,
+						"h": 438
+					}
+				},
+				{
+					"filename": "taterz0107.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 49,
+						"w": 435,
+						"h": 428
+					},
+					"frame": {
+						"x": 1298,
+						"y": 1,
+						"w": 435,
+						"h": 428
+					}
+				},
+				{
+					"filename": "taterz0106.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 59,
+						"w": 438,
+						"h": 418
+					},
+					"frame": {
+						"x": 1,
+						"y": 459,
+						"w": 438,
+						"h": 418
+					}
+				},
+				{
+					"filename": "taterz0069.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1,
+						"y": 879,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0070.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1,
+						"y": 879,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0071.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1,
+						"y": 1272,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0072.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 441,
+						"y": 451,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0073.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 879,
+						"y": 441,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0074.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0075.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0076.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0077.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0078.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0079.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0080.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0081.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0082.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0083.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0084.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0085.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0086.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0087.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0088.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0089.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0090.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0091.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0092.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1317,
+						"y": 431,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0131.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 114,
+						"w": 477,
+						"h": 369
+					},
+					"frame": {
+						"x": 441,
+						"y": 844,
+						"w": 477,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0157.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 114,
+						"w": 477,
+						"h": 369
+					},
+					"frame": {
+						"x": 439,
+						"y": 1215,
+						"w": 477,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0093.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 920,
+						"y": 834,
+						"w": 436,
+						"h": 391
+					}
+				},
+				{
+					"filename": "taterz0158.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 14,
+						"y": 113,
+						"w": 463,
+						"h": 370
+					},
+					"frame": {
+						"x": 1358,
+						"y": 824,
+						"w": 463,
+						"h": 370
+					}
+				},
+				{
+					"filename": "taterz0130.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 14,
+						"y": 114,
+						"w": 463,
+						"h": 369
+					},
+					"frame": {
+						"x": 1358,
+						"y": 1196,
+						"w": 463,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0056.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 135,
+						"w": 420,
+						"h": 348
+					},
+					"frame": {
+						"x": 918,
+						"y": 1227,
+						"w": 420,
+						"h": 348
+					}
+				},
+				{
+					"filename": "taterz0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 17,
+						"y": 111,
+						"w": 461,
+						"h": 372
+					},
+					"frame": {
+						"x": 439,
+						"y": 1586,
+						"w": 461,
+						"h": 372
+					}
+				},
+				{
+					"filename": "taterz0052.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 17,
+						"y": 111,
+						"w": 461,
+						"h": 372
+					},
+					"frame": {
+						"x": 439,
+						"y": 1586,
+						"w": 461,
+						"h": 372
+					}
+				},
+				{
+					"filename": "taterz0105.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 99,
+						"w": 453,
+						"h": 378
+					},
+					"frame": {
+						"x": 1340,
+						"y": 1567,
+						"w": 453,
+						"h": 378
+					}
+				},
+				{
+					"filename": "taterz0104.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 135,
+						"w": 420,
+						"h": 348
+					},
+					"frame": {
+						"x": 918,
+						"y": 1577,
+						"w": 420,
+						"h": 348
+					}
+				}
+			]
+		},
+		{
+			"image": "taterz-2.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1804,
+				"h": 1935
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "taterz0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 117,
+						"w": 430,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 430,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 117,
+						"w": 430,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 430,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0057.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 117,
+						"w": 430,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 430,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0058.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 117,
+						"w": 430,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 430,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0102.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 117,
+						"w": 430,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 430,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0103.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 117,
+						"w": 430,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 430,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0011.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 26,
+						"y": 113,
+						"w": 456,
+						"h": 370
+					},
+					"frame": {
+						"x": 433,
+						"y": 1,
+						"w": 456,
+						"h": 370
+					}
+				},
+				{
+					"filename": "taterz0051.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 26,
+						"y": 113,
+						"w": 456,
+						"h": 370
+					},
+					"frame": {
+						"x": 891,
+						"y": 1,
+						"w": 456,
+						"h": 370
+					}
+				},
+				{
+					"filename": "taterz0129.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 112,
+						"w": 454,
+						"h": 371
+					},
+					"frame": {
+						"x": 1349,
+						"y": 1,
+						"w": 454,
+						"h": 371
+					}
+				},
+				{
+					"filename": "taterz0159.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 112,
+						"w": 454,
+						"h": 371
+					},
+					"frame": {
+						"x": 1,
+						"y": 373,
+						"w": 454,
+						"h": 371
+					}
+				},
+				{
+					"filename": "taterz0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 97,
+						"w": 435,
+						"h": 386
+					},
+					"frame": {
+						"x": 457,
+						"y": 373,
+						"w": 435,
+						"h": 386
+					}
+				},
+				{
+					"filename": "taterz0100.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 97,
+						"w": 435,
+						"h": 386
+					},
+					"frame": {
+						"x": 457,
+						"y": 373,
+						"w": 435,
+						"h": 386
+					}
+				},
+				{
+					"filename": "taterz0060.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 97,
+						"w": 435,
+						"h": 386
+					},
+					"frame": {
+						"x": 894,
+						"y": 373,
+						"w": 435,
+						"h": 386
+					}
+				},
+				{
+					"filename": "taterz0125.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 97,
+						"w": 435,
+						"h": 386
+					},
+					"frame": {
+						"x": 1331,
+						"y": 374,
+						"w": 435,
+						"h": 386
+					}
+				},
+				{
+					"filename": "taterz0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 95,
+						"w": 433,
+						"h": 388
+					},
+					"frame": {
+						"x": 1,
+						"y": 746,
+						"w": 433,
+						"h": 388
+					}
+				},
+				{
+					"filename": "taterz0061.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 95,
+						"w": 433,
+						"h": 388
+					},
+					"frame": {
+						"x": 436,
+						"y": 761,
+						"w": 433,
+						"h": 388
+					}
+				},
+				{
+					"filename": "taterz0062.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 95,
+						"w": 433,
+						"h": 388
+					},
+					"frame": {
+						"x": 436,
+						"y": 761,
+						"w": 433,
+						"h": 388
+					}
+				},
+				{
+					"filename": "taterz0098.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 95,
+						"w": 433,
+						"h": 388
+					},
+					"frame": {
+						"x": 436,
+						"y": 761,
+						"w": 433,
+						"h": 388
+					}
+				},
+				{
+					"filename": "taterz0099.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 95,
+						"w": 433,
+						"h": 388
+					},
+					"frame": {
+						"x": 436,
+						"y": 761,
+						"w": 433,
+						"h": 388
+					}
+				},
+				{
+					"filename": "taterz0126.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 95,
+						"w": 433,
+						"h": 388
+					},
+					"frame": {
+						"x": 436,
+						"y": 761,
+						"w": 433,
+						"h": 388
+					}
+				},
+				{
+					"filename": "taterz0127.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 95,
+						"w": 433,
+						"h": 388
+					},
+					"frame": {
+						"x": 436,
+						"y": 761,
+						"w": 433,
+						"h": 388
+					}
+				},
+				{
+					"filename": "taterz0161.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 95,
+						"w": 433,
+						"h": 388
+					},
+					"frame": {
+						"x": 436,
+						"y": 761,
+						"w": 433,
+						"h": 388
+					}
+				},
+				{
+					"filename": "taterz0063.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 95,
+						"w": 433,
+						"h": 388
+					},
+					"frame": {
+						"x": 871,
+						"y": 761,
+						"w": 433,
+						"h": 388
+					}
+				},
+				{
+					"filename": "taterz0064.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 95,
+						"w": 433,
+						"h": 388
+					},
+					"frame": {
+						"x": 1306,
+						"y": 762,
+						"w": 433,
+						"h": 388
+					}
+				},
+				{
+					"filename": "taterz0065.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 95,
+						"w": 433,
+						"h": 388
+					},
+					"frame": {
+						"x": 1,
+						"y": 1136,
+						"w": 433,
+						"h": 388
+					}
+				},
+				{
+					"filename": "taterz0096.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 94,
+						"w": 435,
+						"h": 389
+					},
+					"frame": {
+						"x": 436,
+						"y": 1151,
+						"w": 435,
+						"h": 389
+					}
+				},
+				{
+					"filename": "taterz0066.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 30,
+						"y": 94,
+						"w": 433,
+						"h": 389
+					},
+					"frame": {
+						"x": 873,
+						"y": 1152,
+						"w": 433,
+						"h": 389
+					}
+				},
+				{
+					"filename": "taterz0097.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 30,
+						"y": 94,
+						"w": 433,
+						"h": 389
+					},
+					"frame": {
+						"x": 1308,
+						"y": 1152,
+						"w": 433,
+						"h": 389
+					}
+				},
+				{
+					"filename": "taterz0068.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 25,
+						"y": 93,
+						"w": 437,
+						"h": 390
+					},
+					"frame": {
+						"x": 1,
+						"y": 1542,
+						"w": 437,
+						"h": 390
+					}
+				},
+				{
+					"filename": "taterz0095.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 27,
+						"y": 93,
+						"w": 435,
+						"h": 390
+					},
+					"frame": {
+						"x": 440,
+						"y": 1543,
+						"w": 435,
+						"h": 390
+					}
+				},
+				{
+					"filename": "taterz0067.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 93,
+						"w": 434,
+						"h": 390
+					},
+					"frame": {
+						"x": 877,
+						"y": 1543,
+						"w": 434,
+						"h": 390
+					}
+				},
+				{
+					"filename": "taterz0094.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 25,
+						"y": 92,
+						"w": 436,
+						"h": 391
+					},
+					"frame": {
+						"x": 1313,
+						"y": 1543,
+						"w": 436,
+						"h": 391
+					}
+				}
+			]
+		},
+		{
+			"image": "taterz-3.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1790,
+				"h": 1852
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "taterz0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 10,
+						"y": 117,
+						"w": 456,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 456,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0053.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 10,
+						"y": 117,
+						"w": 456,
+						"h": 366
+					},
+					"frame": {
+						"x": 459,
+						"y": 1,
+						"w": 456,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0015.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 44,
+						"y": 117,
+						"w": 434,
+						"h": 366
+					},
+					"frame": {
+						"x": 917,
+						"y": 1,
+						"w": 434,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0017.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 44,
+						"y": 117,
+						"w": 434,
+						"h": 366
+					},
+					"frame": {
+						"x": 917,
+						"y": 1,
+						"w": 434,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0031.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 44,
+						"y": 117,
+						"w": 434,
+						"h": 366
+					},
+					"frame": {
+						"x": 917,
+						"y": 1,
+						"w": 434,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0033.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 44,
+						"y": 117,
+						"w": 434,
+						"h": 366
+					},
+					"frame": {
+						"x": 917,
+						"y": 1,
+						"w": 434,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0016.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 48,
+						"y": 117,
+						"w": 430,
+						"h": 366
+					},
+					"frame": {
+						"x": 1353,
+						"y": 1,
+						"w": 430,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0032.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 48,
+						"y": 117,
+						"w": 430,
+						"h": 366
+					},
+					"frame": {
+						"x": 1353,
+						"y": 1,
+						"w": 430,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0023.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 117,
+						"w": 450,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 369,
+						"w": 450,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0025.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 117,
+						"w": 450,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 369,
+						"w": 450,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0039.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 117,
+						"w": 450,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 369,
+						"w": 450,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0041.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 117,
+						"w": 450,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 369,
+						"w": 450,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0024.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 117,
+						"w": 450,
+						"h": 366
+					},
+					"frame": {
+						"x": 453,
+						"y": 369,
+						"w": 450,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0040.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 117,
+						"w": 450,
+						"h": 366
+					},
+					"frame": {
+						"x": 453,
+						"y": 369,
+						"w": 450,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0022.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 117,
+						"w": 449,
+						"h": 366
+					},
+					"frame": {
+						"x": 905,
+						"y": 369,
+						"w": 449,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0026.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 117,
+						"w": 449,
+						"h": 366
+					},
+					"frame": {
+						"x": 905,
+						"y": 369,
+						"w": 449,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0038.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 117,
+						"w": 449,
+						"h": 366
+					},
+					"frame": {
+						"x": 905,
+						"y": 369,
+						"w": 449,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0042.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 117,
+						"w": 449,
+						"h": 366
+					},
+					"frame": {
+						"x": 905,
+						"y": 369,
+						"w": 449,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0133.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 737,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0134.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 737,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0135.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 452,
+						"y": 737,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0136.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 903,
+						"y": 737,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 17,
+						"y": 99,
+						"w": 435,
+						"h": 384
+					},
+					"frame": {
+						"x": 1354,
+						"y": 737,
+						"w": 435,
+						"h": 384
+					}
+				},
+				{
+					"filename": "taterz0059.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 17,
+						"y": 99,
+						"w": 435,
+						"h": 384
+					},
+					"frame": {
+						"x": 1354,
+						"y": 737,
+						"w": 435,
+						"h": 384
+					}
+				},
+				{
+					"filename": "taterz0101.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 17,
+						"y": 99,
+						"w": 435,
+						"h": 384
+					},
+					"frame": {
+						"x": 1354,
+						"y": 737,
+						"w": 435,
+						"h": 384
+					}
+				},
+				{
+					"filename": "taterz0137.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1108,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0138.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1108,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0139.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 452,
+						"y": 1108,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0140.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 903,
+						"y": 1108,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0141.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0142.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0143.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0144.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0145.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0146.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0147.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0148.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0149.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0150.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0151.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0152.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0153.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0154.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0155.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 114,
+						"w": 449,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1479,
+						"w": 449,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0132.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 114,
+						"w": 445,
+						"h": 369
+					},
+					"frame": {
+						"x": 452,
+						"y": 1479,
+						"w": 445,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0128.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 33,
+						"y": 111,
+						"w": 444,
+						"h": 372
+					},
+					"frame": {
+						"x": 899,
+						"y": 1479,
+						"w": 444,
+						"h": 372
+					}
+				},
+				{
+					"filename": "taterz0160.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 33,
+						"y": 111,
+						"w": 444,
+						"h": 372
+					},
+					"frame": {
+						"x": 1345,
+						"y": 1479,
+						"w": 444,
+						"h": 372
+					}
+				}
+			]
+		},
+		{
+			"image": "taterz-4.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1776,
+				"h": 1098
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "taterz0156.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 114,
+						"w": 445,
+						"h": 369
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 445,
+						"h": 369
+					}
+				},
+				{
+					"filename": "taterz0021.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 117,
+						"w": 446,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 372,
+						"w": 446,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0027.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 117,
+						"w": 446,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 372,
+						"w": 446,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0037.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 117,
+						"w": 446,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 372,
+						"w": 446,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0043.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 117,
+						"w": 446,
+						"h": 366
+					},
+					"frame": {
+						"x": 1,
+						"y": 372,
+						"w": 446,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0050.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 116,
+						"w": 442,
+						"h": 367
+					},
+					"frame": {
+						"x": 448,
+						"y": 1,
+						"w": 442,
+						"h": 367
+					}
+				},
+				{
+					"filename": "taterz0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 131,
+						"w": 435,
+						"h": 352
+					},
+					"frame": {
+						"x": 1,
+						"y": 740,
+						"w": 435,
+						"h": 352
+					}
+				},
+				{
+					"filename": "taterz0055.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 131,
+						"w": 435,
+						"h": 352
+					},
+					"frame": {
+						"x": 438,
+						"y": 740,
+						"w": 435,
+						"h": 352
+					}
+				},
+				{
+					"filename": "taterz0012.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 117,
+						"w": 442,
+						"h": 366
+					},
+					"frame": {
+						"x": 449,
+						"y": 370,
+						"w": 442,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0020.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 117,
+						"w": 442,
+						"h": 366
+					},
+					"frame": {
+						"x": 449,
+						"y": 370,
+						"w": 442,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0028.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 117,
+						"w": 442,
+						"h": 366
+					},
+					"frame": {
+						"x": 449,
+						"y": 370,
+						"w": 442,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0036.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 117,
+						"w": 442,
+						"h": 366
+					},
+					"frame": {
+						"x": 449,
+						"y": 370,
+						"w": 442,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0044.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 117,
+						"w": 442,
+						"h": 366
+					},
+					"frame": {
+						"x": 892,
+						"y": 1,
+						"w": 442,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0045.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 117,
+						"w": 442,
+						"h": 366
+					},
+					"frame": {
+						"x": 892,
+						"y": 1,
+						"w": 442,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0046.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 117,
+						"w": 442,
+						"h": 366
+					},
+					"frame": {
+						"x": 892,
+						"y": 1,
+						"w": 442,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0047.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 117,
+						"w": 442,
+						"h": 366
+					},
+					"frame": {
+						"x": 892,
+						"y": 1,
+						"w": 442,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0048.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 117,
+						"w": 442,
+						"h": 366
+					},
+					"frame": {
+						"x": 892,
+						"y": 1,
+						"w": 442,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0049.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 117,
+						"w": 442,
+						"h": 366
+					},
+					"frame": {
+						"x": 892,
+						"y": 1,
+						"w": 442,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 124,
+						"w": 447,
+						"h": 359
+					},
+					"frame": {
+						"x": 875,
+						"y": 738,
+						"w": 447,
+						"h": 359
+					}
+				},
+				{
+					"filename": "taterz0013.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 38,
+						"y": 117,
+						"w": 440,
+						"h": 366
+					},
+					"frame": {
+						"x": 893,
+						"y": 369,
+						"w": 440,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0029.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 38,
+						"y": 117,
+						"w": 440,
+						"h": 366
+					},
+					"frame": {
+						"x": 893,
+						"y": 369,
+						"w": 440,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0054.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 124,
+						"w": 447,
+						"h": 359
+					},
+					"frame": {
+						"x": 1324,
+						"y": 737,
+						"w": 447,
+						"h": 359
+					}
+				},
+				{
+					"filename": "taterz0019.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 38,
+						"y": 117,
+						"w": 440,
+						"h": 366
+					},
+					"frame": {
+						"x": 1335,
+						"y": 369,
+						"w": 440,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0035.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 38,
+						"y": 117,
+						"w": 440,
+						"h": 366
+					},
+					"frame": {
+						"x": 1335,
+						"y": 369,
+						"w": 440,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0014.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 41,
+						"y": 117,
+						"w": 437,
+						"h": 366
+					},
+					"frame": {
+						"x": 1336,
+						"y": 1,
+						"w": 437,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0018.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 41,
+						"y": 117,
+						"w": 437,
+						"h": 366
+					},
+					"frame": {
+						"x": 1336,
+						"y": 1,
+						"w": 437,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0030.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 41,
+						"y": 117,
+						"w": 437,
+						"h": 366
+					},
+					"frame": {
+						"x": 1336,
+						"y": 1,
+						"w": 437,
+						"h": 366
+					}
+				},
+				{
+					"filename": "taterz0034.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 794,
+						"h": 483
+					},
+					"spriteSourceSize": {
+						"x": 41,
+						"y": 117,
+						"w": 437,
+						"h": 366
+					},
+					"frame": {
+						"x": 1336,
+						"y": 1,
+						"w": 437,
+						"h": 366
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:b7a5db3d2d4fed96efb90668b9888f8b:5732f7b3f0e5ed45dd12907073615967:6dc42a37b735b3caa9a5c27aacb44df4$"
+	}
+}
